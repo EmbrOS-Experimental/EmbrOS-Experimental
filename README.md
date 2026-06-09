@@ -1,44 +1,64 @@
-<!--
-You can customize your GitHub profile by creating a repository named exactly as your username.
-GitHub will render this README on your profile page.
--->
+<!-- EmbrOS-Experimental GitHub Profile -->
+<!-- https://github.com/EmbrOS-Experimental -->
 
 <div align="center">
 
-# 👋 EmbrOS
+# 👋 EmbrOS — AI Builder Operating System
 
-**Building the AI Builder Operating System**
+**Open-source tools that give AI coding agents superpowers.**
 
 [![Website](https://img.shields.io/badge/🌐-embros.xyz-orange?style=flat-square)](https://embros.xyz)
-[![Discord](https://img.shields.io/badge/💬-discord.gg/FZsWkYpM9b-blue?style=flat-square)](https://discord.gg/FZsWkYpM9b)
+[![Discord](https://img.shields.io/badge/💬-Discord-blue?style=flat-square)](https://discord.gg/FZsWkYpM9b)
+[![X](https://img.shields.io/badge/X-@probert__mihai-1DA1F2?style=flat-square)](https://x.com/probert_mihai)
+[![awesome](https://img.shields.io/badge/🧰-Awesome_List-2ea043?style=flat-square)](https://github.com/EmbrOS-Experimental/awesome-ai-builder-tools)
 
 </div>
 
 ---
 
-## 🚀 Projects
+## 🧰 The Toolkit
 
-| Project | Description | Stars |
-|---------|-------------|-------|
-| [agent-scope](https://github.com/EmbrOS-Experimental/agent-scope) | DevTools for coding agents — replay, debug, compare agent runs | [![Stars](https://img.shields.io/github/stars/EmbrOS-Experimental/agent-scope)](https://github.com/EmbrOS-Experimental/agent-scope) |
-| [repoeval](https://github.com/EmbrOS-Experimental/repoeval) | Turn repo history into benchmarks for coding agents | [![Stars](https://img.shields.io/github/stars/EmbrOS-Experimental/repoeval)](https://github.com/EmbrOS-Experimental/repoeval) |
-| [context-forge](https://github.com/EmbrOS-Experimental/context-forge) | Compile repos into task-aware context packs | [![Stars](https://img.shields.io/github/stars/EmbrOS-Experimental/context-forge)](https://github.com/EmbrOS-Experimental/context-forge) |
+A curated set of tools for the AI coding agent lifecycle:
+
+### Context & Memory
+| Tool | Description |
+|------|-------------|
+| [**context-forge**](https://github.com/EmbrOS-Experimental/context-forge) | Compile repos into task-aware context packs |
+| [**code-memory-graph**](https://github.com/EmbrOS-Experimental/code-memory-graph) | Git-backed long-term memory for codebases |
+| [**IgnisMemory**](https://github.com/EmbrOS-Experimental/IgnisMemory) | Memory system for AI agents |
+
+### Evaluation & Debugging
+| Tool | Description |
+|------|-------------|
+| [**agent-scope**](https://github.com/EmbrOS-Experimental/agent-scope) | Replay, debug, compare agent runs |
+| [**repoeval**](https://github.com/EmbrOS-Experimental/repoeval) | Real benchmarks from repo history |
+| [**repo-eval**](https://github.com/EmbrOS-Experimental/repo-eval) | SWE-bench compliant evaluation |
+
+### Production Operations
+| Tool | Description |
+|------|-------------|
+| [**patch-runner**](https://github.com/EmbrOS-Experimental/patch-runner) | Autonomous issue solving |
+| [**maintainer-pilot**](https://github.com/EmbrOS-Experimental/maintainer-pilot) | Issue triage & reproduction |
+| [**flake-doctor**](https://github.com/EmbrOS-Experimental/flake-doctor) | Fix flaky tests automatically |
+| [**blast-radius**](https://github.com/EmbrOS-Experimental/blast-radius) | PR risk simulator |
+
+### Skills & Security
+| Tool | Description |
+|------|-------------|
+| [**skill-tape**](https://github.com/EmbrOS-Experimental/skill-tape) | Record workflows as agent skills |
+| [**mcp-shield**](https://github.com/EmbrOS-Experimental/mcp-shield) | Security gateway for MCP tools |
+| [**cyra-os**](https://github.com/EmbrOS-Experimental/cyra-os) | OS-level agent framework |
 
 ---
 
 ## 🔭 Vision
 
-Making AI agents genuinely helpful by giving them the right context at the right time.
+**Making AI agents genuinely helpful by giving them the right context at the right time.**
 
-### The Problem
-- Agents read 400+ files when they need 12
-- Context windows overflow with irrelevant code
-- Benchmarks are synthetic, not real repo issues
-
-### The Solution
-- **RepoEval**: Real benchmarks from real repo history
-- **ContextForge**: Minimal context, maximal relevance
-- **AgentScope**: Debug agent decisions post-mortem
+- Agents read 400+ files when they need 12 → **ContextForge** fixes that
+- Agents forget everything between sessions → **IgnisMemory** fixes that
+- Benchmarks are synthetic → **RepoEval** uses real repo history
+- MCP tools run unrestricted → **MCP Shield** adds security
 
 ---
 
@@ -46,8 +66,9 @@ Making AI agents genuinely helpful by giving them the right context at the right
 
 - **Website**: [embros.xyz](https://embros.xyz)
 - **Discord**: [discord.gg/FZsWkYpM9b](https://discord.gg/FZsWkYpM9b)
-- **Twitter**: [@embOS_ai](https://x.com/embOS_ai)
+- **X**: [@probert_mihai](https://x.com/probert_mihai)
+- **Awesome List**: [awesome-ai-builder-tools](https://github.com/EmbrOS-Experimental/awesome-ai-builder-tools)
 
 ---
 
-> *Built in Romania • Powered by LLMs • Focused on developers*
+> *Built in Romania 🇷🇴 • Powered by LLMs • Focused on developers*
